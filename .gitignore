@@ -1,0 +1,11 @@
+# Only documentation and in-game visuals belong in this repository.
+/*
+!/.gitignore
+!/README.md
+!/README.en.md
+!/docs/
+!/assets/
+/docs/*
+!/docs/*.md
+/assets/*
+!/assets/*.png
